@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK Tech Center – You're Invited</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Exo+2:wght@300;400;600;700&display=swap');
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  body {
+    background:#000000;
+    font-family:'Exo 2',sans-serif;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+  }
+
+  .card {
+    background:#000000;
+    border:1px solid #2a2a2a;
+    max-width:600px;
+    width:100%;
+    position:relative;
+    overflow:hidden;
+    box-shadow: 0 0 60px rgba(180,0,0,0.25), 0 0 120px rgba(180,0,0,0.08);
+  }
+
+  .card::before {
+    content:'';
+    display:block;
+    height:4px;
+    background:linear-gradient(90deg,#b00000,#ff2222,#b00000);
+  }
+
+  .bg-pattern {
+    position:absolute;
+    top:0;left:0;right:0;bottom:0;
+    opacity:0.03;
+    background-image:
+      linear-gradient(#cc0000 1px,transparent 1px),
+      linear-gradient(90deg,#cc0000 1px,transparent 1px);
+    background-size:40px 40px;
+    pointer-events:none;
+  }
+
+  .inner {padding:40px 44px 44px;}
+
+  .divider {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:28px 0;
+  }
+  .divider span {flex:1;height:1px;background:linear-gradient(90deg,transparent,#b00000,transparent);}
+  .divider-icon {color:#cc0000;font-size:18px;}
+
+  .label {
+    text-align:center;
+    font-family:'Rajdhani',sans-serif;
+    font-size:11px;
+    letter-spacing:4px;
+    color:#cc0000;
+    text-transform:uppercase;
+    font-weight:600;
+  }
+
+  h1 {
+    text-align:center;
+    font-family:'Rajdhani',sans-serif;
+    font-size:32px;
+    font-weight:700;
+    color:#fff;
+    letter-spacing:1px;
+    margin:10px 0 4px;
+    line-height:1.15;
+  }
+
+  .body-text {
+    color:#bbb;
+    font-size:15px;
+    line-height:1.75;
+    text-align:center;
+    font-weight:300;
+  }
+  .body-text strong {color:#fff;font-weight:600;}
+
+  .details {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    margin:28px 0;
+  }
+  .detail-box {
+    background:#1a1a1a;
+    border:1px solid #2a2a2a;
+    border-left:3px solid #cc0000;
+    padding:14px 16px;
+  }
+  .detail-label {
+    font-size:10px;
+    letter-spacing:3px;
+    color:#cc0000;
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:4px;
+  }
+  .detail-value {
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    font-family:'Rajdhani',sans-serif;
+    letter-spacing:0.5px;
+  }
+  .detail-box.full {grid-column:1/-1;}
+
+  .map-section {margin-top:28px;}
+  .map-title {
+    font-size:10px;
+    letter-spacing:3px;
+    color:#666;
+    text-transform:uppercase;
+    text-align:center;
+    margin-bottom:14px;
+  }
+  .map-buttons {
+    display:flex;
+    gap:10px;
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+  .map-btn {
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 22px;
+    border:1px solid #2a2a2a;
+    background:#1a1a1a;
+    color:#ccc;
+    text-decoration:none;
+    font-family:'Exo 2',sans-serif;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.5px;
+    transition:all .2s ease;
+  }
+  .map-btn:hover {background:#cc0000;border-color:#cc0000;color:#fff;}
+  .map-btn svg {width:16px;height:16px;flex-shrink:0;}
+
+  .footer {
+    text-align:center;
+    margin-top:36px;
+    padding-top:24px;
+    border-top:1px solid #1e1e1e;
+    color:#444;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+  }
+
+  .corner {
+    position:absolute;
+    width:40px;height:40px;
+    border-color:#cc0000;
+    border-style:solid;
+    opacity:0.5;
+  }
+  .corner.tl {top:8px;left:8px;border-width:2px 0 0 2px;}
+  .corner.br {bottom:8px;right:8px;border-width:0 2px 2px 0;}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-pattern"></div>
+  <div class="corner tl"></div>
+  <div class="corner br"></div>
+
+  <div class="inner">
+
+ <img src="logo_ak_tech.jpg" style="width:200px; margin:0 auto; display:block;">
+    <div style="height:120px; margin-bottom:32px;"></div>
+
+    <p class="label">Madrid · Formula E Jarama e-Prix</p>
+
+    <div class="divider"><span></span><span class="divider-icon">◆</span><span></span></div>
+
+    <h1>You're Invited</h1>
+
+    <div class="divider"><span></span><span class="divider-icon">◆</span><span></span></div>
+
+    <p class="body-text">
+      Dear friends and colleagues,<br><br>
+      With all of us converging on Madrid for the <strong>Jarama e-Prix</strong> — our home race — we'd love to take this opportunity to welcome you to our <strong>brand-new Madrid facilities</strong>.<br><br>
+      Join us for drinks, good food, and great company before the action kicks off on track.
+    </p>
+
+    <div class="details">
+      <div class="detail-box">
+        <div class="detail-label">Date</div>
+        <div class="detail-value">Friday, March 20</div>
+      </div>
+      <div class="detail-box">
+        <div class="detail-label">Time</div>
+        <div class="detail-value">20:00 h</div>
+      </div>
+      <div class="detail-box full">
+        <div class="detail-label">Venue</div>
+        <div class="detail-value">AK Tech Center · Calle Loeches 20-E, Alcorcón, Madrid</div>
+      </div>
+      <div class="detail-box full" style="border-left-color:#333;">
+        <div class="detail-label" style="color:#777;">Dress Code</div>
+        <div class="detail-value" style="color:#aaa;font-size:14px;font-weight:400;">Casual — or straight from the circuit, you're more than welcome</div>
+      </div>
+    </div>
+
+    <div class="map-section">
+      <p class="map-title">▸ Open in your preferred maps app</p>
+      <div class="map-buttons">
+
+        <a class="map-btn" href="https://maps.app.goo.gl/DovugVuEEimzgKiR7" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#EA4335"/>
+            <circle cx="12" cy="9" r="2.5" fill="white"/>
+          </svg>
+          Google Maps
+        </a>
+
+        <a class="map-btn" href="https://waze.com/ul?q=Calle+Loeches+20-E+Alcorcon+Madrid&navigate=yes" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="12" cy="11" rx="8" ry="7.5" fill="#33ccff"/>
+            <circle cx="9" cy="14" r="1.5" fill="white"/>
+            <circle cx="15" cy="14" r="1.5" fill="white"/>
+            <path d="M9 10 Q12 8 15 10" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          </svg>
+          Waze
+        </a>
+
+      </div>
+    </div>
+
+    <div class="footer">
+      Al Kamel Systems · alkamelsystems.com
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
